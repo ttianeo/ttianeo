@@ -55,55 +55,46 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ttianeo&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ttianeo&theme=default" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ttianeo&theme=tokyonight" width="100%" alt="Tianeo Profile Summary" />
-</picture>
-
-<br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ttianeo&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ttianeo&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ttianeo&theme=tokyonight" height="146" alt="Tianeo Profile Summary" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ttianeo&theme=tokyonight&utcOffset=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ttianeo&theme=default&utcOffset=8" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ttianeo&theme=tokyonight&utcOffset=8" height="146" alt="Productive Time (UTC+8)" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ttianeo&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true&bg_color=1a1b27&rank_icon=github&border_radius=6" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=ttianeo&show_icons=true&include_all_commits=true&count_private=false&theme=default&hide_border=true&bg_color=f8fafc&rank_icon=github&border_radius=6" />
-    <img src="https://github-stats-extended.vercel.app/api?username=ttianeo&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true&bg_color=1a1b27&rank_icon=github&border_radius=6" height="184" alt="Tianeo GitHub Stats" />
+    <img src="https://github-stats-extended.vercel.app/api?username=ttianeo&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true&bg_color=1a1b27&rank_icon=github&border_radius=6" height="158" alt="Tianeo GitHub Stats" />
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ttianeo&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=1a1b27&border_radius=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ttianeo&layout=compact&langs_count=6&theme=default&hide_border=true&bg_color=f8fafc&border_radius=6" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ttianeo&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=1a1b27&border_radius=6" height="184" alt="Most Used Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ttianeo&layout=compact&langs_count=6&card_width=396&theme=tokyonight&hide_border=true&bg_color=1a1b27&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ttianeo&layout=compact&langs_count=6&card_width=396&theme=default&hide_border=true&bg_color=f8fafc&border_radius=6" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ttianeo&layout=compact&langs_count=6&card_width=396&theme=tokyonight&hide_border=true&bg_color=1a1b27&border_radius=6" height="158" alt="Most Used Languages" />
   </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ttianeo&theme=tokyonight&hide_border=true&background=1a1b27&card_width=830&card_height=165&border_radius=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ttianeo&theme=default&hide_border=true&background=f8fafc&card_width=830&card_height=165&border_radius=6" />
-  <img src="https://streak-stats.demolab.com?user=ttianeo&theme=tokyonight&hide_border=true&background=1a1b27&card_width=830&card_height=165&border_radius=6" width="100%" alt="GitHub Streak Stats" />
-</picture>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ttianeo&theme=tokyo-night&bg_color=1a1b27&color=a9b1d6&line=38bdf8&point=f7768e&area=true&hide_border=true&radius=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ttianeo&theme=github-compact&bg_color=f8fafc&color=1e293b&line=0284c7&point=ec4899&area=true&hide_border=true&radius=6" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ttianeo&theme=tokyo-night&bg_color=1a1b27&color=a9b1d6&line=38bdf8&point=f7768e&area=true&hide_border=true&radius=6" width="100%" alt="Contribution Activity Graph" />
-</picture>
-
-</div>
-
----
-
-<!-- ==================== FOOTER ==================== -->
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A0ea5e9%2C55%3A4338ca%2C100%3A0f172a&height=110&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A0f172a%2C50%3A6366f1%2C100%3A38bdf8&height=110&section=footer" />
-  <img alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0ea5e9%2C55%3A4338ca%2C100%3A0f172a&height=110&section=footer" width="100%" />
-</picture>
-
-<sub>Built with curiosity · Thanks for stopping by!</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ttianeo&theme=tokyonight&hide_border=true&background=1a1b27&card_width=590&card_height=170&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ttianeo&theme=default&hide_border=true&background=f8fafc&card_width=590&card_height=170&border_radius=6" />
+    <img src="https://streak-stats.demolab.com?user=ttianeo&theme=tokyonight&hide_border=true&background=1a1b27&card_width=590&card_height=170&border_radius=6" height="146" alt="GitHub Streak Stats" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ttianeo&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ttianeo&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ttianeo&theme=tokyonight" height="146" alt="Top Languages by Repo" />
+  </picture>
+</p>
 
 </div>
