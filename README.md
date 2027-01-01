@@ -1,11 +1,5 @@
-<!-- ==================== HERO BANNER ==================== -->
+<!-- ==================== HEADER ==================== -->
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A0f172a%2C45%3A4338ca%2C100%3A0ea5e9&height=210&section=header&text=Tianeo&fontSize=72&fontColor=f8fafc&fontAlignY=38&desc=Creative%20Coder%20%C2%B7%20MCP%20Toolsmith%20%C2%B7%20WebGL%20%26%20AI%20Explorer&descSize=19&descAlignY=59&descColor=bae6fd&animation=none" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A38bdf8%2C50%3A6366f1%2C100%3A0f172a&height=210&section=header&text=Tianeo&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Creative%20Coder%20%C2%B7%20MCP%20Toolsmith%20%C2%B7%20WebGL%20%26%20AI%20Explorer&descSize=19&descAlignY=59&descColor=e0f2fe&animation=none" />
-  <img alt="Tianeo Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0f172a%2C45%3A4338ca%2C100%3A0ea5e9&height=210&section=header&text=Tianeo&fontSize=72&fontColor=f8fafc&fontAlignY=38&desc=Creative%20Coder%20%C2%B7%20MCP%20Toolsmith%20%C2%B7%20WebGL%20%26%20AI%20Explorer&descSize=19&descAlignY=59&descColor=bae6fd&animation=none" width="100%" />
-</picture>
 
 <a href="https://github.com/ttianeo">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=640&height=40&lines=Hey+there%2C+I'm+Tianeo+%F0%9F%91%8B;Building+MCP+tools%2C+3D+WebGL+scenes+%26+playful+software;Hangzhou+%C2%B7+Hangzhou+Dianzi+University;Turning+curious+ideas+into+interactive+craft+%E2%9C%A8" alt="Typing SVG" />
